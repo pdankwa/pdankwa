@@ -10,7 +10,7 @@ I'm interested in how linguistic knowledge can inform the development, analysis 
 
 A recurring theme in my work is exploring how language technologies handle linguistic variation and languages with limited computational resources. I use Akan (Twi) as one research case, drawing on my native-speaker knowledge and linguistic background.
 
-🔬 Research Interests
+**Research Interests**
 
 - Natural Language Processing and Natural Language Understanding
 - Speech Processing and Speech Technology

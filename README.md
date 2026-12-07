@@ -22,17 +22,11 @@ A recurring theme in my work is exploring how language technologies handle lingu
 
 **Selected Projects**
 
-*"Twi Corpus Explorer" ()*
+*"Twi Corpus Explorer" 
 
 Completed project · Corpus Linguistics · Text Processing · POS Tagging
 
 A corpus-based project for exploring Akan text through frequency analysis, concordances, n-grams, collocations and part-of-speech tagging. It also explores linguistic differences between Asante and Akuapem Twi.
-
-*Akan LLM Evaluation*
-
-Exploratory project · Language Model Evaluation · Low-Resource NLP
-
-An investigation into whether language models can distinguish linguistically well-formed and ill-formed Akan constructions using minimal-pair testing, alongside translation-based evaluation.
 
 *Twi Tokenizer Study*
 
@@ -45,6 +39,13 @@ An investigation into how different subword tokenization approaches represent Ak
 Completed coursework project · Computational Grammar · XLE
 
 A computational grammar project exploring how linguistic structures such as pro-drop, tense/aspect marking and serial verb constructions can be represented using Lexical-Functional Grammar.
+
+*Akan LLM Evaluation*  - In progress
+
+Exploratory project · Language Model Evaluation · Low-Resource NLP
+
+An investigation into whether language models can distinguish linguistically well-formed and ill-formed Akan constructions using minimal-pair testing, alongside translation-based evaluation.
+
 
 **Tools and Methods**
 
